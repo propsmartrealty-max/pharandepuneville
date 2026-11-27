@@ -870,5 +870,214 @@ export const SEO_TOPICAL_PAGES = {
         a: "Yes, our dedicated NRI Services Desk manages virtual video walkthroughs, digital documentation, tenant verification, and ongoing property leasing."
       }
     ]
+  },
+// =========================================================================
+  // 10,000 DAILY IMPRESSIONS ENGINE — HIGH-CATCHMENT & TRANSIT EXPANSION
+  // =========================================================================
+
+  "flats-near-hinjewadi-phase-1": {
+    slug: "flats-near-hinjewadi-phase-1",
+    targetKeyword: "Flats Near Hinjewadi Phase 1 Pune",
+    secondaryKeywords: [
+      "Flats near Rajiv Gandhi Infotech Park", "2 BHK near Hinjewadi Phase 1",
+      "3 BHK flats near Hinjewadi Phase 1", "apartments near Infosys Hinjewadi",
+      "Punawale to Hinjewadi Phase 1 distance", "Pharande Puneville near Hinjewadi"
+    ],
+    title: "Flats Near Hinjawadi Phase 1 | 8 Mins Drive | Pharande Puneville",
+    description: "Premium 2, 2.5 & 3 BHK flats near Hinjawadi Phase 1 Rajiv Gandhi Infotech Park. Avoid Marunji traffic with direct 8-minute commute via Bhumkar Chowk.",
+    heading: "Luxury Residences Near Hinjawadi Phase 1 IT Hub — Pharande Puneville",
+    summary: "Strategic high-end township living for tech professionals at Infosys, Wipro, TCS, and Cognizant. Enjoy an 8-minute effortless commute without Marunji peak-hour gridlocks.",
+    price: "From ₹85 Lakhs* onwards",
+    canonicalUrl: "https://pharande-puneville.in/flats-near-hinjewadi-phase-1",
+    sectionId: "location",
+    schemaType: "RealEstateListing",
+    faq: [
+      {
+        q: "What is the driving time from Pharande Puneville to Hinjawadi Phase 1?",
+        a: "Pharande Puneville is approximately 4.8 km from Hinjawadi Phase 1 (Circle 1), taking just 8-10 minutes via Dange Chowk and the Bhumkar underpass."
+      },
+      {
+        q: "Why do tech professionals prefer Punawale over Hinjawadi proper?",
+        a: "Punawale offers cleaner air, higher PCMC infrastructure quality, wider DP roads, zero Marunji traffic snarls, and significantly larger township layouts like Puneville with 60% open greens."
+      }
+    ]
+  },
+
+  "flats-near-hinjewadi-phase-2-3": {
+    slug: "flats-near-hinjewadi-phase-2-3",
+    targetKeyword: "Flats Near Hinjewadi Phase 2 & 3 Pune",
+    secondaryKeywords: [
+      "2 BHK flats near Hinjewadi Phase 2", "3 BHK near Hinjewadi Phase 3",
+      "apartments near Tech Mahindra Hinjewadi", "residences near Quadron Business Park",
+      "Punawale flats near IT Park Pune"
+    ],
+    title: "Flats Near Hinjawadi Phase 2 & 3 | Quick Commute | Pharande Puneville",
+    description: "Spacious 2, 2.5 & 3 BHK luxury residences connecting seamlessly to Hinjawadi Phase 2 & 3. 28-Acre integrated township with 40+ lifestyle amenities.",
+    heading: "Executive Residences Serving Hinjawadi Phase 2 & Phase 3 IT Corridor",
+    summary: "Seamless arterial transit to Quadron, Embassy TechZone, and Phase 3 megacampuses. Experience serene living along the scenic Punawale greens after work.",
+    price: "From ₹85 Lakhs* onwards",
+    canonicalUrl: "https://pharande-puneville.in/flats-near-hinjewadi-phase-2-3",
+    sectionId: "location",
+    schemaType: "RealEstateListing",
+    faq: [
+      {
+        q: "How accessible is Embassy TechZone and Hinjawadi Phase 2 from Puneville?",
+        a: "You can reach Hinjawadi Phase 2 in approximately 12-14 minutes via the 130m PCMC Ring Road and Dange Chowk arterial road."
+      }
+    ]
+  },
+
+  "flats-near-pcmc-metro-station": {
+    slug: "flats-near-pcmc-metro-station",
+    targetKeyword: "Flats Near Metro Station PCMC Hinjewadi Metro Line 3",
+    secondaryKeywords: [
+      "Flats near Hinjewadi Metro line", "Punawale metro connectivity",
+      "Pune Metro Line 3 residential projects", "apartments near Wakad metro station",
+      "Pharande Puneville metro connectivity"
+    ],
+    title: "Flats Near Pune Metro Line 3 (Hinjawadi - Shivajinagar) | Pharande Puneville",
+    description: "Capitalize on high appreciation near Pune Metro Line 3 connecting Hinjawadi to Shivajinagar. Just 5-7 mins to nearest metro stations at Wakad & Hinjawadi.",
+    heading: "Prime Metro Connectivity — Hinjawadi-Shivajinagar Metro Line 3 Corridor",
+    summary: "Strategically located within 5 to 7 minutes of upcoming Metro Line 3 stations, offering rapid transit to Pune University, Shivajinagar, and the IT hub.",
+    price: "High Capital Growth Corridor",
+    canonicalUrl: "https://pharande-puneville.in/flats-near-pcmc-metro-station",
+    sectionId: "location",
+    schemaType: "RealEstateListing",
+    faq: [
+      {
+        q: "Which metro line is closest to Pharande Puneville Punawale?",
+        a: "The Pune Metro Line 3 (Hinjawadi to Shivajinagar Metro) with stations at Megapolis, Hinjawadi Chowk, and Wakad Chowk is just 5-7 minutes away."
+      }
+    ]
+  },
+
+  "punawale-vs-wakad-property-comparison": {
+    slug: "punawale-vs-wakad-property-comparison",
+    targetKeyword: "Punawale vs Wakad Real Estate Comparison 2026",
+    secondaryKeywords: [
+      "Punawale vs Wakad price comparison", "Is Punawale better than Wakad",
+      "Punawale property investment vs Wakad", "Wakad vs Punawale flats price"
+    ],
+    title: "Punawale vs Wakad Property Rates & Living | Comparison 2026",
+    description: "Detailed analysis: Why home buyers are choosing Punawale over Wakad in 2026. Price difference of ₹2,500/sq.ft., larger layouts & 28-acre integrated townships.",
+    heading: "Punawale vs Wakad — Price, Appreciation & Lifestyle Comparison",
+    summary: "While Wakad has reached saturation with dense standalone towers at ₹9,000-₹11,000/sq.ft., Punawale offers masterplanned 28-acre townships like Puneville at ₹7,200-₹8,200/sq.ft. with higher capital upside.",
+    price: "Save ₹20L - ₹35L vs Wakad",
+    canonicalUrl: "https://pharande-puneville.in/punawale-vs-wakad-property-comparison",
+    sectionId: "location",
+    schemaType: "Article",
+    faq: [
+      {
+        q: "Why is Punawale becoming more popular than Wakad?",
+        a: "Wakad is densely congested with standalone buildings lacking large open amenities. Punawale offers superior township masterplans like Puneville (60% open space, 4 Olympic pools, 22-ft skywalk) at 25% lower prices."
+      },
+      {
+        q: "What is the price difference between flats in Wakad and Punawale?",
+        a: "2 BHK flats in Wakad average ₹95L to ₹1.25 Cr, whereas identical or larger 2 BHKs in Pharande Puneville start from ₹85 Lakhs, delivering immediate ₹15L-₹30L savings."
+      }
+    ]
+  },
+
+  "punawale-vs-tathawade-flats-price": {
+    slug: "punawale-vs-tathawade-flats-price",
+    targetKeyword: "Punawale vs Tathawade Flats Price & Review",
+    secondaryKeywords: [
+      "Punawale vs Tathawade", "Tathawade vs Punawale real estate",
+      "flats in Tathawade price", "Punawale property rates 2026"
+    ],
+    title: "Punawale vs Tathawade Real Estate 2026 | Which is Better to Buy?",
+    description: "Comprehensive comparison between Punawale and Tathawade residential hubs. Discover connectivity, upcoming PCMC infrastructure, and township advantages at Puneville.",
+    heading: "Punawale vs Tathawade — Evaluating the West Pune Golden Corridor",
+    summary: "Both micro-markets border the Mumbai-Pune Expressway. Discover why Punawale provides superior masterplanned residential zoning compared to mixed institutional zones in Tathawade.",
+    price: "Smart West Pune Investment",
+    canonicalUrl: "https://pharande-puneville.in/punawale-vs-tathawade-flats-price",
+    sectionId: "location",
+    schemaType: "Article",
+    faq: [
+      {
+        q: "Which location offers better peaceful residential living: Punawale or Tathawade?",
+        a: "Punawale is primarily zoned for masterplanned residential communities with wider internal roads, whereas Tathawade has high student and commercial congestion."
+      }
+    ]
+  },
+
+  "ready-possession-flats-punawale": {
+    slug: "ready-possession-flats-punawale",
+    targetKeyword: "Ready Possession Flats in Punawale Pune",
+    secondaryKeywords: [
+      "Ready to move flats in Punawale", "Puneville ready possession 2 BHK",
+      "3 BHK ready possession Punawale", "flats with OC in Punawale",
+      "immediate possession flats PCMC"
+    ],
+    title: "Ready Possession Flats in Punawale | OC Received | Pharande Puneville",
+    description: "Move in immediately. Ready possession and near-possession luxury 2, 2.5 & 3 BHK apartments at Pharande Puneville, Punawale. Zero GST on ready inventory.",
+    heading: "Ready Possession & Immediate Move-in Residences — Pharande Puneville",
+    summary: "Avoid rental double-burden and under-construction risks. Explore ready-to-move-in and near-possession configurations with active occupancy status and verified MahaRERA compliance.",
+    price: "Save GST on Ready Units",
+    canonicalUrl: "https://pharande-puneville.in/ready-possession-flats-punawale",
+    sectionId: "residences",
+    schemaType: "Apartment",
+    faq: [
+      {
+        q: "Are there ready possession flats available at Pharande Puneville?",
+        a: "Yes, earlier phases (Phase I and Phase II) have completed clusters with families happily residing, while select near-possession inventory is available in new phases."
+      },
+      {
+        q: "Do I have to pay GST on ready possession apartments?",
+        a: "No! Properties with an Occupancy Certificate (OC) attract 0% GST, saving buyers 5% of the total agreement value immediately."
+      }
+    ]
+  },
+
+  "luxury-townships-pcmc-pune": {
+    slug: "luxury-townships-pcmc-pune",
+    targetKeyword: "Luxury Integrated Townships in PCMC Pune",
+    secondaryKeywords: [
+      "Top townships in PCMC", "Integrated township Pune West",
+      "best gated community in Punawale", "townships near Mumbai Pune Expressway",
+      "Pharande Puneville 28 acre township"
+    ],
+    title: "Top Luxury Integrated Townships in PCMC Pune | Pharande Puneville (28 Acres)",
+    description: "Explore PCMC Pune top 28-acre integrated township: Pharande Puneville by Aedas. 4 Olympic-sized pools, 22-ft skywalk, 60% open greens & world-class security.",
+    heading: "Benchmark of Integrated Township Living in PCMC — Pharande Puneville",
+    summary: "Spanning 28 pristine acres in Punawale, Pharande Puneville sets the benchmark for gated community infrastructure in North-West Pune with international architectural masterplanning.",
+    price: "28-Acre Global Masterplan",
+    canonicalUrl: "https://pharande-puneville.in/luxury-townships-pcmc-pune",
+    sectionId: "vision",
+    schemaType: "ApartmentComplex",
+    faq: [
+      {
+        q: "What makes Pharande Puneville unique among PCMC townships?",
+        a: "Puneville is masterplanned by Aedas (world rank #2 architecture firm), features an exclusive 22-foot elevated vehicular-free skywalk, 4 Olympic-sized swimming pools, and 60% open green space."
+      }
+    ]
+  },
+
+  "pcmc-infrastructure-roadmap-2026-punawale": {
+    slug: "pcmc-infrastructure-roadmap-2026-punawale",
+    targetKeyword: "PCMC Infrastructure Roadmap 2026 Punawale Real Estate",
+    secondaryKeywords: [
+      "Punawale development plan 2026", "PCMC 130m Ring Road Punawale",
+      "Punawale DP road expansion", "Pune real estate investment trends 2026",
+      "Punawale property appreciation forecast"
+    ],
+    title: "PCMC Infrastructure Roadmap 2026: Why Punawale Property is Surging",
+    description: "Deep dive into PCMC transformative 2026 infrastructure: 130m Ring Road, Hinjawadi-Shivajinagar Metro Line 3, and why Punawale property appreciation is leading West Pune.",
+    heading: "PCMC Infrastructure & Growth Corridor 2026 — The Punawale Boom",
+    summary: "With multi-crore public capital expenditures allocated to the 130m Ring Road, widening of the Punawale-Marunji link, and rapid Hinjawadi Metro progress, property values in Punawale are primed for 12-15% CAGR.",
+    price: "High-Growth Investment Corridor",
+    canonicalUrl: "https://pharande-puneville.in/pcmc-infrastructure-roadmap-2026-punawale",
+    sectionId: "location",
+    schemaType: "Article",
+    faq: [
+      {
+        q: "How will the 130m PCMC Ring Road impact Punawale and Puneville?",
+        a: "The Ring Road drastically reduces travel times across Pimpri-Chinchwad, connecting Punawale directly to Chakan, Talegaon, Hinjawadi, and Pune Airport without city congestion."
+      },
+      {
+        q: "What is the expected property appreciation rate in Punawale over the next 3 years?",
+        a: "Driven by metro operationalization and tech corridor expansion, Punawale properties are projected to appreciate at 10-14% annually through 2028."
+      }
+    ]
   }
 };

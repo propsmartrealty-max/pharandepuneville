@@ -6,7 +6,7 @@
   <!-- Primary Canonical Landing Page -->
   <url>
     <loc>https://pharande-puneville.in/</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/" />
@@ -17,28 +17,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/" />
     <image:image>
       <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
-      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township</image:title>
-      <image:caption>Aerial panorama of Pharande Puneville luxury residential township in Punawale, PCMC Pune</image:caption>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
       <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
     </image:image>
     <image:image>
       <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
-      <image:title>Pharande Puneville Evening Skyline and Facade</image:title>
-      <image:caption>Illuminated high-rise residential towers designed by Aedas at Punawale Pune</image:caption>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
       <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
     </image:image>
     <image:image>
       <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
       <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
-      <image:caption>Signature elevated skywalk connecting clusters with pedestrian safety</image:caption>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/amenities/olympic-pool.png</image:loc>
+      <image:title>Pharande Puneville Olympic-Sized Swimming Pool & Deck</image:title>
+      <image:caption>One of 4 international Olympic-sized swimming pools and luxury pool deck at Pharande Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/masterplan-layout.jpg</image:loc>
+      <image:title>Pharande Puneville Master Plan & 28-Acre Cluster Layout</image:title>
+      <image:caption>Complete master plan layout by Aedas showing 19 towers, central amenities, and 60% landscaped greens.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-classic.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Floor Plan & Layout 752 Sq.Ft.</image:title>
+      <image:caption>Detailed 2 BHK Royale floor plan showing living room, private balcony, master bedroom, and kitchen utility.</image:caption>
       <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
     </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/2-bhk-flats-in-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/2-bhk-flats-in-punawale" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/2-bhk-flats-in-punawale" />
@@ -46,12 +64,30 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/2-bhk-flats-in-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/2-bhk-flats-in-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/2-bhk-flats-in-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-classic.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Floor Plan & Layout 752 Sq.Ft.</image:title>
+      <image:caption>Detailed 2 BHK Royale floor plan showing living room, private balcony, master bedroom, and kitchen utility.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-wing-q.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Grande Floor Plan 848 Sq.Ft.</image:title>
+      <image:caption>Architectural floor plan for 2 BHK Grande in Wing Q Cluster D at Pharande Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/2-bhk-flats-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/2-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/2-bhk-flats-punawale" />
@@ -59,11 +95,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/2-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/2-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/2-bhk-flats-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-classic.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Floor Plan & Layout 752 Sq.Ft.</image:title>
+      <image:caption>Detailed 2 BHK Royale floor plan showing living room, private balcony, master bedroom, and kitchen utility.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-wing-q.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Grande Floor Plan 848 Sq.Ft.</image:title>
+      <image:caption>Architectural floor plan for 2 BHK Grande in Wing Q Cluster D at Pharande Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/2.5-bhk-flats-in-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/2.5-bhk-flats-in-punawale" />
@@ -72,11 +126,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/2.5-bhk-flats-in-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/2.5-bhk-flats-in-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/2.5-bhk-flats-in-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2.5bhk-luxury.jpg</image:loc>
+      <image:title>Pharande Puneville 2.5 BHK Floor Plan with Private Study 948 Sq.Ft.</image:title>
+      <image:caption>2.5 BHK Luxury layout featuring dedicated work-from-home study pod and cross-ventilated sundeck.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/2.5-bhk-flats-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/2.5-bhk-flats-punawale" />
@@ -85,12 +157,30 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/2.5-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/2.5-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/2.5-bhk-flats-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2.5bhk-luxury.jpg</image:loc>
+      <image:title>Pharande Puneville 2.5 BHK Floor Plan with Private Study 948 Sq.Ft.</image:title>
+      <image:caption>2.5 BHK Luxury layout featuring dedicated work-from-home study pod and cross-ventilated sundeck.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/3-bhk-flats-in-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/3-bhk-flats-in-punawale" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/3-bhk-flats-in-punawale" />
@@ -98,12 +188,30 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/3-bhk-flats-in-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/3-bhk-flats-in-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/3-bhk-flats-in-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-3bhk-master.jpg</image:loc>
+      <image:title>Pharande Puneville 3 BHK Floor Plan 1172 Sq.Ft.</image:title>
+      <image:caption>Spacious 3 BHK luxury layout with double master suites, expansive dining area, and panoramic balconies.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/3-bhk-flats-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/3-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/3-bhk-flats-punawale" />
@@ -111,11 +219,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/3-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/3-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/3-bhk-flats-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-3bhk-master.jpg</image:loc>
+      <image:title>Pharande Puneville 3 BHK Floor Plan 1172 Sq.Ft.</image:title>
+      <image:caption>Spacious 3 BHK luxury layout with double master suites, expansive dining area, and panoramic balconies.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/4-bhk-flats-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/4-bhk-flats-punawale" />
@@ -124,11 +250,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/4-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/4-bhk-flats-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/4-bhk-flats-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/aedas</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/aedas" />
@@ -137,11 +281,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/aedas" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/aedas" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/aedas" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/aedas-vision</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/aedas-vision" />
@@ -150,11 +312,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/aedas-vision" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/aedas-vision" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/aedas-vision" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/amenities</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/amenities" />
@@ -163,11 +343,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/amenities" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/amenities" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/amenities" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/amenities/olympic-pool.png</image:loc>
+      <image:title>Pharande Puneville Olympic-Sized Swimming Pool & Deck</image:title>
+      <image:caption>One of 4 international Olympic-sized swimming pools and luxury pool deck at Pharande Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-club-lounge.jpg</image:loc>
+      <image:title>Pharande Puneville Grand Clubhouse & Indoor Leisure Lounge</image:title>
+      <image:caption>Multi-tier state-of-the-art clubhouse with indoor badminton, banquet facilities, and private screening lounge.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/book-visit</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/book-visit" />
@@ -176,11 +374,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/book-visit" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/book-visit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/book-visit" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/brochure</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/brochure" />
@@ -189,12 +405,30 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/brochure" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/brochure" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/brochure" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/cluster-d</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/cluster-d" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/cluster-d" />
@@ -202,11 +436,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/cluster-d" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/cluster-d" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/cluster-d" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/masterplan-layout.jpg</image:loc>
+      <image:title>Pharande Puneville Master Plan & 28-Acre Cluster Layout</image:title>
+      <image:caption>Complete master plan layout by Aedas showing 19 towers, central amenities, and 60% landscaped greens.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/construction</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/construction" />
@@ -215,11 +467,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/construction" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/construction" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/construction" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/developer</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/developer" />
@@ -228,11 +498,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/developer" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/developer" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/developer" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/emi</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/emi" />
@@ -241,11 +529,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/emi" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/emi" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/emi" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/emi-calculator</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/emi-calculator" />
@@ -254,11 +560,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/emi-calculator" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/emi-calculator" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/emi-calculator" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/financials</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/financials" />
@@ -267,11 +591,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/financials" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/financials" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/financials" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/flats-in-tathawade-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-in-tathawade-punawale" />
@@ -280,11 +622,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-in-tathawade-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-in-tathawade-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-in-tathawade-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/flats-near-baner-balewadi</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-near-baner-balewadi" />
@@ -293,11 +653,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-near-baner-balewadi" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-near-baner-balewadi" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-near-baner-balewadi" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/flats-near-hinjawadi-it-park</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-near-hinjawadi-it-park" />
@@ -306,11 +684,79 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-near-hinjawadi-it-park" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-near-hinjawadi-it-park" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-near-hinjawadi-it-park" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://pharande-puneville.in/flats-near-hinjewadi-phase-1</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-1" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-1" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-1" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-1" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-1" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-1" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/location-map.jpg</image:loc>
+      <image:title>Pharande Puneville Location Map & Hinjawadi Connectivity Route</image:title>
+      <image:caption>Strategic arterial map showing 2 mins to Mumbai-Pune Expressway and 8 mins to Hinjawadi IT Park Phase 1.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://pharande-puneville.in/flats-near-hinjewadi-phase-2-3</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-2-3" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-2-3" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-2-3" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-2-3" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-2-3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-near-hinjewadi-phase-2-3" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/location-map.jpg</image:loc>
+      <image:title>Pharande Puneville Location Map & Hinjawadi Connectivity Route</image:title>
+      <image:caption>Strategic arterial map showing 2 mins to Mumbai-Pune Expressway and 8 mins to Hinjawadi IT Park Phase 1.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/flats-near-mumbai-pune-expressway</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-near-mumbai-pune-expressway" />
@@ -319,11 +765,48 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-near-mumbai-pune-expressway" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-near-mumbai-pune-expressway" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-near-mumbai-pune-expressway" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/location-map.jpg</image:loc>
+      <image:title>Pharande Puneville Location Map & Hinjawadi Connectivity Route</image:title>
+      <image:caption>Strategic arterial map showing 2 mins to Mumbai-Pune Expressway and 8 mins to Hinjawadi IT Park Phase 1.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://pharande-puneville.in/flats-near-pcmc-metro-station</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-near-pcmc-metro-station" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/flats-near-pcmc-metro-station" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://pharande-puneville.in/flats-near-pcmc-metro-station" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-near-pcmc-metro-station" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-near-pcmc-metro-station" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-near-pcmc-metro-station" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/location-map.jpg</image:loc>
+      <image:title>Pharande Puneville Location Map & Hinjawadi Connectivity Route</image:title>
+      <image:caption>Strategic arterial map showing 2 mins to Mumbai-Pune Expressway and 8 mins to Hinjawadi IT Park Phase 1.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/flats-near-ravet-pcmc</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-near-ravet-pcmc" />
@@ -332,11 +815,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-near-ravet-pcmc" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-near-ravet-pcmc" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-near-ravet-pcmc" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/flats-near-wakad-pcmc</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/flats-near-wakad-pcmc" />
@@ -345,11 +846,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/flats-near-wakad-pcmc" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/flats-near-wakad-pcmc" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/flats-near-wakad-pcmc" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/floor-plans</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/floor-plans" />
@@ -358,11 +877,35 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/floor-plans" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/floor-plans" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/floor-plans" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-classic.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Floor Plan & Layout 752 Sq.Ft.</image:title>
+      <image:caption>Detailed 2 BHK Royale floor plan showing living room, private balcony, master bedroom, and kitchen utility.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-wing-q.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Grande Floor Plan 848 Sq.Ft.</image:title>
+      <image:caption>Architectural floor plan for 2 BHK Grande in Wing Q Cluster D at Pharande Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2.5bhk-luxury.jpg</image:loc>
+      <image:title>Pharande Puneville 2.5 BHK Floor Plan with Private Study 948 Sq.Ft.</image:title>
+      <image:caption>2.5 BHK Luxury layout featuring dedicated work-from-home study pod and cross-ventilated sundeck.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-3bhk-master.jpg</image:loc>
+      <image:title>Pharande Puneville 3 BHK Floor Plan 1172 Sq.Ft.</image:title>
+      <image:caption>Spacious 3 BHK luxury layout with double master suites, expansive dining area, and panoramic balconies.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/gallery</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/gallery" />
@@ -371,11 +914,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/gallery" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/gallery" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/gallery" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/location</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/location" />
@@ -384,11 +945,54 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/location" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/location" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/location" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/location-map.jpg</image:loc>
+      <image:title>Pharande Puneville Location Map & Hinjawadi Connectivity Route</image:title>
+      <image:caption>Strategic arterial map showing 2 mins to Mumbai-Pune Expressway and 8 mins to Hinjawadi IT Park Phase 1.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://pharande-puneville.in/luxury-townships-pcmc-pune</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/luxury-townships-pcmc-pune" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/luxury-townships-pcmc-pune" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://pharande-puneville.in/luxury-townships-pcmc-pune" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/luxury-townships-pcmc-pune" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/luxury-townships-pcmc-pune" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/luxury-townships-pcmc-pune" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/masterplan</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/masterplan" />
@@ -397,11 +1001,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/masterplan" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/masterplan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/masterplan" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/masterplan-layout.jpg</image:loc>
+      <image:title>Pharande Puneville Master Plan & 28-Acre Cluster Layout</image:title>
+      <image:caption>Complete master plan layout by Aedas showing 19 towers, central amenities, and 60% landscaped greens.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/nri-investment-punawale-pune</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/nri-investment-punawale-pune" />
@@ -410,11 +1032,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/nri-investment-punawale-pune" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/nri-investment-punawale-pune" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/nri-investment-punawale-pune" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/nri-property-investment-punawale-pune</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/nri-property-investment-punawale-pune" />
@@ -423,12 +1063,61 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/nri-property-investment-punawale-pune" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/nri-property-investment-punawale-pune" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/nri-property-investment-punawale-pune" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://pharande-puneville.in/pcmc-infrastructure-roadmap-2026-punawale</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/pcmc-infrastructure-roadmap-2026-punawale" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/pcmc-infrastructure-roadmap-2026-punawale" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://pharande-puneville.in/pcmc-infrastructure-roadmap-2026-punawale" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/pcmc-infrastructure-roadmap-2026-punawale" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/pcmc-infrastructure-roadmap-2026-punawale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/pcmc-infrastructure-roadmap-2026-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/pharande-puneville-cluster-d</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/pharande-puneville-cluster-d" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/pharande-puneville-cluster-d" />
@@ -436,11 +1125,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/pharande-puneville-cluster-d" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/pharande-puneville-cluster-d" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/pharande-puneville-cluster-d" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/masterplan-layout.jpg</image:loc>
+      <image:title>Pharande Puneville Master Plan & 28-Acre Cluster Layout</image:title>
+      <image:caption>Complete master plan layout by Aedas showing 19 towers, central amenities, and 60% landscaped greens.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/pharande-spaces-legacy</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/pharande-spaces-legacy" />
@@ -449,11 +1156,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/pharande-spaces-legacy" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/pharande-spaces-legacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/pharande-spaces-legacy" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/pharande-spaces-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/pharande-spaces-punawale" />
@@ -462,11 +1187,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/pharande-spaces-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/pharande-spaces-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/pharande-spaces-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/pricing</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/pricing" />
@@ -475,11 +1218,91 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/pricing" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/pricing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/pricing" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://pharande-puneville.in/punawale-vs-tathawade-flats-price</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/punawale-vs-tathawade-flats-price" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/punawale-vs-tathawade-flats-price" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://pharande-puneville.in/punawale-vs-tathawade-flats-price" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/punawale-vs-tathawade-flats-price" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/punawale-vs-tathawade-flats-price" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/punawale-vs-tathawade-flats-price" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://pharande-puneville.in/punawale-vs-wakad-property-comparison</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/punawale-vs-wakad-property-comparison" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/punawale-vs-wakad-property-comparison" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://pharande-puneville.in/punawale-vs-wakad-property-comparison" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/punawale-vs-wakad-property-comparison" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/punawale-vs-wakad-property-comparison" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/punawale-vs-wakad-property-comparison" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-22ft-skywalk</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-22ft-skywalk" />
@@ -488,11 +1311,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-22ft-skywalk" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-22ft-skywalk" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-22ft-skywalk" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-aedas-architecture</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-aedas-architecture" />
@@ -501,11 +1342,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-aedas-architecture" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-aedas-architecture" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-aedas-architecture" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-amenities</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-amenities" />
@@ -514,11 +1373,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-amenities" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-amenities" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-amenities" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/amenities/olympic-pool.png</image:loc>
+      <image:title>Pharande Puneville Olympic-Sized Swimming Pool & Deck</image:title>
+      <image:caption>One of 4 international Olympic-sized swimming pools and luxury pool deck at Pharande Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-club-lounge.jpg</image:loc>
+      <image:title>Pharande Puneville Grand Clubhouse & Indoor Leisure Lounge</image:title>
+      <image:caption>Multi-tier state-of-the-art clubhouse with indoor badminton, banquet facilities, and private screening lounge.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-brochure-download</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-brochure-download" />
@@ -527,11 +1404,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-brochure-download" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-brochure-download" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-brochure-download" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-cluster-a</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-cluster-a" />
@@ -540,11 +1435,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-cluster-a" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-cluster-a" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-cluster-a" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/masterplan-layout.jpg</image:loc>
+      <image:title>Pharande Puneville Master Plan & 28-Acre Cluster Layout</image:title>
+      <image:caption>Complete master plan layout by Aedas showing 19 towers, central amenities, and 60% landscaped greens.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-cluster-b</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-cluster-b" />
@@ -553,11 +1466,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-cluster-b" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-cluster-b" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-cluster-b" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/masterplan-layout.jpg</image:loc>
+      <image:title>Pharande Puneville Master Plan & 28-Acre Cluster Layout</image:title>
+      <image:caption>Complete master plan layout by Aedas showing 19 towers, central amenities, and 60% landscaped greens.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-cluster-c</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-cluster-c" />
@@ -566,12 +1497,30 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-cluster-c" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-cluster-c" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-cluster-c" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/masterplan-layout.jpg</image:loc>
+      <image:title>Pharande Puneville Master Plan & 28-Acre Cluster Layout</image:title>
+      <image:caption>Complete master plan layout by Aedas showing 19 towers, central amenities, and 60% landscaped greens.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-cluster-d</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-cluster-d" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/puneville-cluster-d" />
@@ -579,11 +1528,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-cluster-d" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-cluster-d" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-cluster-d" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/masterplan/masterplan-layout.jpg</image:loc>
+      <image:title>Pharande Puneville Master Plan & 28-Acre Cluster Layout</image:title>
+      <image:caption>Complete master plan layout by Aedas showing 19 towers, central amenities, and 60% landscaped greens.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-podium-landscape.jpg</image:loc>
+      <image:title>Pharande Puneville Podium Green Landscape & Reflexology Park</image:title>
+      <image:caption>Zero-traffic vehicular-free podium landscaped gardens and meditation zones at Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-floor-plans</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-floor-plans" />
@@ -592,11 +1559,35 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-floor-plans" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-floor-plans" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-floor-plans" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-classic.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Floor Plan & Layout 752 Sq.Ft.</image:title>
+      <image:caption>Detailed 2 BHK Royale floor plan showing living room, private balcony, master bedroom, and kitchen utility.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2bhk-wing-q.jpg</image:loc>
+      <image:title>Pharande Puneville 2 BHK Grande Floor Plan 848 Sq.Ft.</image:title>
+      <image:caption>Architectural floor plan for 2 BHK Grande in Wing Q Cluster D at Pharande Puneville Punawale.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-2.5bhk-luxury.jpg</image:loc>
+      <image:title>Pharande Puneville 2.5 BHK Floor Plan with Private Study 948 Sq.Ft.</image:title>
+      <image:caption>2.5 BHK Luxury layout featuring dedicated work-from-home study pod and cross-ventilated sundeck.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/floorplans/floorplan-3bhk-master.jpg</image:loc>
+      <image:title>Pharande Puneville 3 BHK Floor Plan 1172 Sq.Ft.</image:title>
+      <image:caption>Spacious 3 BHK luxury layout with double master suites, expansive dining area, and panoramic balconies.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-investment-rental-yield</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-investment-rental-yield" />
@@ -605,11 +1596,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-investment-rental-yield" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-investment-rental-yield" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-investment-rental-yield" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-maharera-status</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-maharera-status" />
@@ -618,11 +1627,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-maharera-status" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-maharera-status" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-maharera-status" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-phase-1</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-phase-1" />
@@ -631,11 +1658,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-phase-1" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-phase-1" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-phase-1" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-phase-2</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-phase-2" />
@@ -644,11 +1689,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-phase-2" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-phase-2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-phase-2" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-phase-3</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-phase-3" />
@@ -657,12 +1720,30 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-phase-3" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-phase-3" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-phase-3" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-price-list</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-price-list" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/puneville-price-list" />
@@ -670,12 +1751,30 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-price-list" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-price-list" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-price-list" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-punawale</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-punawale" />
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/puneville-punawale" />
@@ -683,11 +1782,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-punawale" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-punawale" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-resale-rental</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-resale-rental" />
@@ -696,11 +1813,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-resale-rental" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-resale-rental" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-resale-rental" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-reviews-faq</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-reviews-faq" />
@@ -709,11 +1844,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-reviews-faq" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-reviews-faq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-reviews-faq" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-specifications-quality</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-specifications-quality" />
@@ -722,11 +1875,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-specifications-quality" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-specifications-quality" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-specifications-quality" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-vs-godrej-woodsville</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-vs-godrej-woodsville" />
@@ -735,11 +1906,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-vs-godrej-woodsville" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-vs-godrej-woodsville" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-vs-godrej-woodsville" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-vs-kolte-patil-life-republic</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-vs-kolte-patil-life-republic" />
@@ -748,11 +1937,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-vs-kolte-patil-life-republic" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-vs-kolte-patil-life-republic" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-vs-kolte-patil-life-republic" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/puneville-vs-pharande-kairosa</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/puneville-vs-pharande-kairosa" />
@@ -761,11 +1968,60 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/puneville-vs-pharande-kairosa" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/puneville-vs-pharande-kairosa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/puneville-vs-pharande-kairosa" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://pharande-puneville.in/ready-possession-flats-punawale</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/ready-possession-flats-punawale" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://pharande-puneville.in/ready-possession-flats-punawale" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://pharande-puneville.in/ready-possession-flats-punawale" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/ready-possession-flats-punawale" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/ready-possession-flats-punawale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/ready-possession-flats-punawale" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/residences</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/residences" />
@@ -774,11 +2030,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/residences" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/residences" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/residences" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/skywalk</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/skywalk" />
@@ -787,11 +2061,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/skywalk" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/skywalk" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/skywalk" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/towers</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/towers" />
@@ -800,11 +2092,29 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/towers" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/towers" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/towers" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
   <url>
     <loc>https://pharande-puneville.in/vision</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://pharande-puneville.in/vision" />
@@ -813,6 +2123,24 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pharande-puneville.in/vision" />
     <xhtml:link rel="alternate" hreflang="en-SG" href="https://pharande-puneville.in/vision" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharande-puneville.in/vision" />
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner1.jpg</image:loc>
+      <image:title>Pharande Puneville 28-Acre Aedas Masterplanned Township Aerial View</image:title>
+      <image:caption>Panoramic drone view of Pharande Puneville luxury residential township in Punawale, PCMC Pune designed by Aedas.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/hero/banner2.jpg</image:loc>
+      <image:title>Pharande Puneville Evening Skyline and Architectural Facade</image:title>
+      <image:caption>Illuminated high-rise residential towers designed by world #1 architects Aedas at Punawale Pune.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://pharande-puneville.in/images/puneville/gallery/gallery-skywalk-promenade.jpg</image:loc>
+      <image:title>Pharande Puneville 22-Foot Elevated Skywalk Promenade</image:title>
+      <image:caption>Signature 22-ft high vehicular-free pedestrian skywalk connecting all residential clusters at Puneville.</image:caption>
+      <image:geo_location>Punawale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
   </url>
 
 </urlset>
